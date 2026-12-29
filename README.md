@@ -2,41 +2,33 @@
 
 **Data engineering and analytics** · Newark, NJ · [LinkedIn](https://www.linkedin.com/in/rahul-lakhera/)
 
-I build data pipelines and reporting tools for healthcare and commercial analytics. At Axtria, I led an eight-person analytics team and automated weekly refreshes that saved more than 16 hours of team effort each week. Before that, I worked on healthcare analytics at Infosys.
+I have nearly five years of experience in healthcare and commercial analytics at Axtria and Infosys. At Axtria, I led an eight-person analytics team and automated weekly data refreshes, saving the team more than **16 hours each week**.
 
-I'm completing an M.S. in Data Science at the New Jersey Institute of Technology, with graduation expected in May 2027.
+I'm completing an **M.S. in Data Science** at New Jersey Institute of Technology, with graduation expected in May 2027. I work with SQL, Python, Amazon Redshift, Matillion and AWS.
 
-## Selected projects
+## [HealthFlow](https://github.com/rlakhera01-gif/healthflow-aws) · AWS data engineering
 
-### [HealthFlow](https://github.com/rlakhera01-gif/healthflow-aws) · AWS data engineering
+I built a pipeline that takes five synthetic healthcare datasets from S3 through Glue, Athena and SageMaker to QuickSight. The final dashboard matched **10,201 scored inpatient encounters** with zero dropped rows. The local example shows how to keep a join from inflating medication counts and how to catch a missing patient when the same ID appears in an older batch.
 
-How do you know a dashboard reflects the batch you just processed? I built a pipeline that checks record counts and relationships before scoring, then reconciles predictions with the QuickSight refresh. The final run accounted for all **10,201 synthetic inpatient encounters**.
+[Run the offline example](https://github.com/rlakhera01-gif/healthflow-aws#run-the-local-example) · [Read the SQL](https://github.com/rlakhera01-gif/healthflow-aws/blob/main/sql/13_create_readmission_features.sql) · [Trace a failed batch](https://github.com/rlakhera01-gif/healthflow-aws/blob/main/docs/operations.md)
 
-[Inspect the SQL](https://github.com/rlakhera01-gif/healthflow-aws/tree/main/sql) · [Compare model results](https://github.com/rlakhera01-gif/healthflow-aws/blob/main/results.json)
+## [SmartHomeHub](https://github.com/rlakhera01-gif/smarthomehub-app) · Python and SQLite
 
-### [SmartHomeHub](https://github.com/rlakhera01-gif/smarthomehub-app) · Python and SQLite
+I built the web application for a team database project with 14 tables and seven reports. If a user tries to delete a customer's last hub, the app rolls back the transaction and preserves the connected devices. The integration tests exercise that failure through the same HTTP handler the interface uses.
 
-I built the browser application for a team database project. The interface connects customers to devices through their hubs, enforces rules during edits and exposes seven reports over a 14-table schema.
+[Walk through the app](https://github.com/rlakhera01-gif/smarthomehub-app#a-two-minute-walkthrough) · [Review the application code](https://github.com/rlakhera01-gif/smarthomehub-app/blob/main/webapp.py) · [Inspect the tests](https://github.com/rlakhera01-gif/smarthomehub-app/blob/main/verify.py)
 
-[Explore the application](https://github.com/rlakhera01-gif/smarthomehub-app/blob/main/webapp.py) · [Inspect the integration tests](https://github.com/rlakhera01-gif/smarthomehub-app/blob/main/verify.py)
+## [Hotel booking cancellations](https://github.com/rlakhera01-gif/hotel-cancellations-tableau) · Tableau, SQL and Dash
 
-### [Hotel booking cancellations](https://github.com/rlakhera01-gif/hotel-cancellations-tableau) · Tableau, SQL and Dash
+I built the Tableau dashboard, refined the team's Dash views and deployed the interactive app. Of 119,390 bookings, **37.0%** were canceled. For City Hotel group bookings made at least 91 days ahead, the rate was **78.3%**. Select that heatmap cell and the Groups bar to explore the difference.
 
-I built the Tableau dashboard and helped develop and deploy our team's linked Dash views. Across 119,390 bookings, 37.0% were canceled. For City Hotel group bookings made at least 91 days ahead, the rate rose to **78.3%**.
+[Open the live dashboard](https://hotel-booking-cancellations-rahul.onrender.com/) · [Check the SQL](https://github.com/rlakhera01-gif/hotel-cancellations-tableau/blob/main/analysis.sql) · [Review the shared Dash code](https://github.com/rlakhera01-gif/hotel-booking-cancellations-dash)
 
-[Try the interactive dashboard](https://hotel-booking-cancellations-rahul.onrender.com/) · [Review the Dash code](https://github.com/rlakhera01-gif/hotel-booking-cancellations-dash) · [Reproduce the comparison](https://github.com/rlakhera01-gif/hotel-cancellations-tableau/blob/main/analysis.sql)
+## Selected modeling results
 
-## More work
-
-| Project | Question |
+| Project | What the comparison showed |
 |---|---|
-| [MovieLens recommendations](https://github.com/rlakhera01-gif/Movie-Recommendation-System-SVD-vs-Neural-Collaborative-Filtering-NCF-) | How does matrix factorization compare with a neural recommender on 100,000 ratings? |
-| [Superstore forecasting](https://github.com/rlakhera01-gif/Superstore-Sales-Forecasting) | Which models improve on a last-month sales forecast? |
-| [Telecom churn](https://github.com/rlakhera01-gif/Telco-Customer-Churn) | How well does logistic regression separate customers who leave from those who stay? |
-| [Thyroid recurrence classification](https://github.com/rlakhera01-gif/Classification-of-Thyroid-Cancer-Recurrence-Least-Squares-vs-Linear-SVM-) | How do two linear classifiers compare when recurrence is the minority class? |
-
-## Tools I use
-
-- **Engineering** — Python, SQL, Amazon Redshift, Matillion, S3, Glue, Athena, Lambda and Step Functions
-- **Analytics** — Tableau, QuickSight, Power BI, pandas and Plotly Dash
-- **Modeling** — scikit-learn, XGBoost, PyTorch and SageMaker
+| [Monthly sales forecasting](https://github.com/rlakhera01-gif/Superstore-Sales-Forecasting) | Prophet had the lowest error across four forecasts for the same ten months, with 15.34% MAPE. |
+| [Telecom churn](https://github.com/rlakhera01-gif/Telco-Customer-Churn) | A lower cutoff raised recall from 57.2% to 75.9% and added 226 customers to the outreach list. |
+| [MovieLens recommendations](https://github.com/rlakhera01-gif/Movie-Recommendation-System-SVD-vs-Neural-Collaborative-Filtering-NCF-) | Matrix factorization beat the neural model on both rating error and top-ten hit rate across the test split. |
+| [Thyroid recurrence classification](https://github.com/rlakhera01-gif/Classification-of-Thyroid-Cancer-Recurrence-Least-Squares-vs-Linear-SVM-) | In nested cross-validation, a linear SVM averaged 0.945 balanced accuracy against 0.925 for least squares. |
