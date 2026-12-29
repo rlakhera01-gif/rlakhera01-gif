@@ -1,10 +1,17 @@
 # Rahul Lakhera
 
-**Data engineering and analytics** · Newark, NJ · [LinkedIn](https://www.linkedin.com/in/rahul-lakhera/)
+**Data engineering and analytics engineering** · Newark, NJ · [LinkedIn](https://www.linkedin.com/in/rahul-lakhera/)
 
-I have nearly five years of experience in healthcare and commercial analytics at Axtria and Infosys. At Axtria, I led an eight-person analytics team and automated weekly data refreshes, saving the team more than **16 hours each week**.
+Nearly five years of healthcare and pharmaceutical analytics experience across Axtria and Infosys. M.S. Data Science candidate at NJIT (3.81/4.00 GPA, expected May 2027), AWS Certified Cloud Practitioner.
 
-I'm completing an **M.S. in Data Science** at New Jersey Institute of Technology, with graduation expected in May 2027. I work with SQL, Python, Amazon Redshift, Matillion and AWS.
+### Selected professional engineering achievements
+
+- **30–40 ETL jobs → 1 manual trigger.** Documented dependencies and built a Matillion master orchestration job spanning five warehouse layers. Added conditional SQL quality gates; the team could resume processing from a failed component after remediation.
+- **25 minutes → under 2 minutes.** Reworked a slow Redshift job using direct table relationships and fewer redundant joins, reducing runtime by over 92% while preserving required outputs.
+- **Reliable business delivery.** Worked with gigabytes of vendor CSV data in S3 and Redshift, full and incremental loads, SCD Type 1/2, key reconciliation and week-over-week checks. Progressed through three promotions to lead a team of 6–8 and bridge operations and development during a platform migration.
+- **Healthcare search and prediction.** Built Elasticsearch indexes and tuned provider-search relevance at Infosys; feature engineering and scikit-learn modeling improved member attrition prediction accuracy by an estimated 15–20%.
+
+The repositories below contain academic projects and independent portfolio extensions using synthetic or public datasets. Professional accomplishments summarize my own work; employer code and data are excluded.
 
 ## [HealthFlow](https://github.com/rlakhera01-gif/healthflow-aws) · AWS data engineering
 
